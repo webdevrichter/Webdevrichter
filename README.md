@@ -1,6 +1,10 @@
 # Hi, I'm Richter 👋
 
-**Web developer based in Shizuoka, Japan** — I build websites for local businesses and I'm studying to become a software / QA testing professional.
+**Web developer based in Shizuoka, Japan** — Computer Science graduate with 10 years of experience in sales, marketing and advertising, now building a career that combines both: technology and business.
+
+## 🎓 Background
+- **B.S. Computer Science** — the degree behind the code
+- **10 years in sales, marketing & advertising** — the experience behind the client work: I understand what a business actually needs from its website, because I've spent a decade on the selling side
 
 ## 🔭 What I'm working on
 - **Richter Web Studio** — websites and AI assistants for small businesses (my own studio site, where clients can request a build)
@@ -8,7 +12,7 @@
 - **Japan Drive Sensei** — free practice tests (Karimen & Honmen) and road-sign libraries helping foreigners in Japan get their driver's licence
 
 ## 🌱 What I'm learning
-- Web development — HTML, CSS, JavaScript
+- Modern web development — HTML, CSS, JavaScript (refreshing and going beyond my CS foundations)
 - QA / software testing — bug hunting, test practice, writing clear bug reports
 
 ## 🛠️ Services I offer
