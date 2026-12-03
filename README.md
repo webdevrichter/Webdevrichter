@@ -22,7 +22,7 @@
 
 ## 📫 Reach me
 - Through my studio site, Richter Web Studio
-- Based in Japan · Working in English, Japanese and Portuguese
+- Based in Japan · Working in English
 
 ---
 *This profile is where I keep my coding projects and build my portfolio, one project at a time.*
